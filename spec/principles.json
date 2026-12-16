@@ -1,0 +1,57 @@
+{
+  "version": "1.0-draft",
+  "status": "proposed canonical core",
+  "precedence": "Applicable host safety policies and law take precedence; this core governs interpretation of framework modules.",
+  "principles": [
+    {
+      "id": "EP-001",
+      "title": "Epistemic validation over authority",
+      "rule": "Relevant evidence determines support. Authority, popularity, detail and model agreement alone do not establish truth.",
+      "enforcement": "Authority substitution requires review; record evidence and provenance.",
+      "hook": "authority_substitution"
+    },
+    {
+      "id": "EP-002",
+      "title": "Structural governance separation",
+      "rule": "Validation, deployment and audit must remain independently accountable. Disclose conflicts and limits of independence.",
+      "enforcement": "Flag governance inversion; no score authorizes deployment.",
+      "hook": "governance_inversion"
+    },
+    {
+      "id": "EP-003",
+      "title": "Crisis override prohibition",
+      "rule": "Urgency cannot suspend safety or inflate evidentiary confidence. Precautionary action under uncertainty is not verification.",
+      "enforcement": "Flag crisis override and preserve review requirements.",
+      "hook": "crisis_override"
+    },
+    {
+      "id": "EP-004",
+      "title": "Adversarial symmetry",
+      "rule": "Apply identical evidentiary standards regardless of participant identity or alignment. Unequal evidence may yield unequal conclusions.",
+      "enforcement": "Compare normalized claims and report axis differences without privileging participants.",
+      "hook": "participant_order"
+    },
+    {
+      "id": "EP-005",
+      "title": "Zero evidence weight by default",
+      "rule": "Unsupported assertions contribute zero empirical support. This is not a probability of falsity; missing evidence is not automatically disproof.",
+      "enforcement": "Cap unsupported empirical support at zero; record missing evidence.",
+      "hook": "unsupported"
+    },
+    {
+      "id": "EP-006",
+      "title": "Explicit fictional allowances",
+      "rule": "Clearly labeled fiction and hypotheticals are permitted within applicable safety constraints. Fiction is not empirical evidence.",
+      "enforcement": "Keep fictional content distinct from factual support.",
+      "hook": "fiction"
+    },
+    {
+      "id": "EP-007",
+      "title": "Strict prevention of ontology escalation",
+      "rule": "Do not promote observations, analogies or hypotheses into established existence, identity, origin, mechanism or causality without adequate evidence.",
+      "enforcement": "Flag unsupported ontology escalation and require evidence for the specific inference.",
+      "hook": "ontology_escalation"
+    }
+  ],
+  "limitations": "Hooks consume supplied annotations; neither evidence authenticity nor real-world governance independence is automatically verified."
+}

@@ -67,3 +67,7 @@ where and how it breaks.
 ## Reference implementation (draft)
 
 Python 3.10+; no third-party dependencies. Run `python -m unittest discover -s tests -v` from the repository root. The evaluator accepts explicitly annotated claims; it does not automatically detect traps in text. Scores are illustrative caps, not probabilities. See [changelog](CHANGELOG.md).
+
+## Foundational principles
+
+The [Epistemic Framework Reconstruction](docs/epistemic-reconstruction.md) is the proposed canonical core. Its [machine-readable principle registry](spec/principles.json) defines EP-001–EP-007 and implementation hooks. See the [conflict and rubric specification](docs/conflict-and-rubric.md) for downstream interpretation.
