@@ -36,3 +36,7 @@ Flags identify review needs, not proof of misconduct. Field-card counts and soci
 
 ## Scope
 Public epistemic calibration may examine anomalous reports without assigning unsupported origins. Private theorycrafting is outside this repository update.
+
+## Canonical core reference
+
+Interpret this specification under the [Epistemic Framework Reconstruction](epistemic-reconstruction.md) and [principle registry](../spec/principles.json). Report inconsistencies rather than silently overriding the core.
