@@ -8,3 +8,7 @@
 - Clarify that scores and historical thresholds are unvalidated heuristics.
 - Exclude private research and fictional propulsion materials.
 - Pending: full legacy module parity, independent calibration, test execution and maintainer approval.
+
+- Add six-axis conflict reference evaluator and synthetic tests.
+- Establish the proposed canonical reconstruction, machine-readable principle registry and traceability matrix.
+- Pending: cross-module cap reconciliation and executed regression tests.
