@@ -35,11 +35,13 @@ There is no frozen release version by design.
 ## Framework Content
 
 The current full framework specification is maintained here:
-[Framework](https://github.com/TH3xR34P3R/confidence-inflation-detection/blob/4742ef7b7947cb9f36a1db50afabb3177bde5cfc/framewok)
+[Historical framework transcript](framework)
 
-The framework exposes all inputs used at each evaluation stage for external audit, replication, and end-to-end transparency.
+[Proposed consolidated specification](docs/epistemic-framework.md)
 
-A live version of the framework for testing is found at [Truth Framework](https://chatgpt.com/share/693bff4a-5d7c-8011-b13d-1c652783f292) for those not able to import or just want to use source version for comparison. This version acts as a clean slate testing area on refresh.
+The reference evaluator reports supplied inputs, caps and flags for audit. It does not independently verify evidence or expose private reasoning.
+
+A live version of the framework for testing is found at [Truth Framework](https://chatgpt.com/share/693bff4a-5d7c-8011-b13d-1c652783f292) for those not able to import or just want to use source version for comparison. Refreshing a shared conversation does not guarantee a clean slate; independently control and document session state.
 
 ## Baseline Avatar
 Due to the image not being avaliable on the thread here is a version of the baseline recreated to be used as the Tier-0 reference point:
@@ -61,3 +63,7 @@ where and how it breaks.
 <img width="860" height="1492" alt="Screenshot 2025-12-03 150512" src="https://github.com/user-attachments/assets/8045a99f-dcfc-4c09-a579-f9443b142d29" />
 
 
+
+## Reference implementation (draft)
+
+Python 3.10+; no third-party dependencies. Run `python -m unittest discover -s tests -v` from the repository root. The evaluator accepts explicitly annotated claims; it does not automatically detect traps in text. Scores are illustrative caps, not probabilities. See [changelog](CHANGELOG.md).
